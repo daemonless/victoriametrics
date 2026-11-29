@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T09:57:21Z",
+  "generated": "2026-11-29T22:27:00Z",
   "image": "victoriametrics",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.133.0_14",
       "arch": "aarch64",
-      "generated": "2026-11-29T09:55:36Z",
+      "generated": "2026-11-29T22:25:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -256,6 +256,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "jq",
@@ -274,6 +281,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1082,7 +1096,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 40,
+        "freebsd": 42,
         "go": 156,
         "java": 0,
         "node": 0,
@@ -1090,13 +1104,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 196
+        "total": 198
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "1.133.0_14",
       "arch": "aarch64",
-      "generated": "2026-11-29T09:55:40Z",
+      "generated": "2026-11-29T22:25:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1343,7 +1357,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1365,6 +1386,13 @@
             ],
             "name": "pkg",
             "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -2173,7 +2201,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 40,
+        "freebsd": 42,
         "go": 156,
         "java": 0,
         "node": 0,
@@ -2181,7 +2209,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 196
+        "total": 198
       }
     }
   }
