@@ -18,13 +18,8 @@ VictoriaMetrics is a fast, cost-effective, and scalable time-series database and
 | **Source** | [https://github.com/VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) |
 | **Website** | [https://victoriametrics.com/](https://victoriametrics.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | Installed from the FreeBSD quarterly package repository. | Most users — recommended. |
-| `pkg-latest` | Installed from the FreeBSD latest package repository. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -113,6 +108,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **VictoriaMetrics** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install victoriametrics
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -160,6 +163,12 @@ Open `http://<server>:8428` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8428` | TCP | Web UI (vmui), PromQL API and metrics ingestion |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | Installed from the FreeBSD quarterly package repository. | Most users — recommended. |
+| `pkg-latest` | Installed from the FreeBSD latest package repository. | Alternative build. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
